@@ -1,8 +1,8 @@
-# Python Playground
+# QA Automation Portfolio
 
-### 🌐 [Click here to view the Live Allure Test Report](https://weilini.github.io/python-playground/)
+### 🌐 [Click here to view the Live Allure Test Report](https://weilini.github.io/qa-automation-portfolio/)
 
-![Tests](https://github.com/weilini/python-playground/actions/workflows/tests.yml/badge.svg)
+![Tests](https://github.com/weilini/qa-automation-portfolio/actions/workflows/tests.yml/badge.svg)
 ![Coverage](https://img.shields.io/badge/coverage-63%25-green)
 
 A hands-on software engineering portfolio project demonstrating production-ready QA and backend development practices.

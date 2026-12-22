@@ -1,4 +1,4 @@
-"""Entry point for the Python Playground."""
+"""Entry point for the QA Automation Portfolio."""
 
 
 def greet(name: str) -> str:
