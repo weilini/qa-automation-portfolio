@@ -27,15 +27,19 @@ jobs:
         python -m pip install --upgrade pip
         pip install -e ".[dev]"
 
+    - name: Install Playwright browsers
+      run: playwright install --with-deps chromium
+
     - name: Run tests with Allure
       run: |
-        # 加上了 continue-on-error 意味着即使测试失败，也会继续往下走去生成报告
-        pytest -n auto --ignore=tests/test_api.py --alluredir=allure-results
-      continue-on-error: true
+        pytest -n auto \
+          --ignore=tests/test_api.py \
+          --ignore=tests/load \
+          --alluredir=allure-results
 
     - name: Get Allure history
       uses: actions/checkout@v4
-      if: always()
+      if: always() && github.event_name == 'push'
       continue-on-error: true
       with:
         ref: gh-pages
@@ -43,14 +47,14 @@ jobs:
 
     - name: Generate Allure Report
       uses: simple-elf/allure-report-action@master
-      if: always()
+      if: always() && github.event_name == 'push'
       with:
         allure_results: allure-results
         allure_history: allure-history
         keep_reports: 20
 
     - name: Deploy Allure Report to GitHub Pages
-      if: always()
+      if: always() && github.event_name == 'push'
       uses: peaceiris/actions-gh-pages@v3
       with:
         github_token: ${{ secrets.GITHUB_TOKEN }}
