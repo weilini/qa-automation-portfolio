@@ -13,13 +13,13 @@ class TestFormatName:
     """Tests for format_name()."""
 
     def test_first_and_last(self):
-        assert format_name("Lini", "Wei") == "Lini Wei"
+        assert format_name("Alice", "Smith") == "Alice Smith"
 
     def test_with_middle(self):
-        assert format_name("Lini", "Wei", "Mary") == "Lini Mary Wei"
+        assert format_name("Alice", "Smith", "Mary") == "Alice Mary Smith"
 
     def test_empty_middle(self):
-        assert format_name("Lini", "Wei", "") == "Lini Wei"
+        assert format_name("Alice", "Smith", "") == "Alice Smith"
 
 
 class TestSumAll:
@@ -42,8 +42,8 @@ class TestBuildProfile:
     """Tests for build_profile()."""
 
     def test_two_fields(self):
-        result = build_profile(name="Lini", city="Dublin")
-        assert result == {"name": "Lini", "city": "Dublin"}
+        result = build_profile(name="Alice", city="Dublin")
+        assert result == {"name": "Alice", "city": "Dublin"}
 
     def test_no_fields(self):
         assert build_profile() == {}

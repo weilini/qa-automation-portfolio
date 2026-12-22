@@ -61,7 +61,7 @@ class BankAccount:
 
 if __name__ == "__main__":
     # Manual test
-    account = BankAccount("Lini", 100.0)
+    account = BankAccount("Alice", 100.0)
     print(account.get_balance())  # 100.0
 
     account.deposit(50.0)

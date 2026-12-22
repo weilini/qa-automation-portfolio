@@ -53,7 +53,7 @@ class TestGreetUser:
     """Tests for greet_user()."""
 
     def test_normal_greeting(self):
-        assert greet_user("Lini", "Dublin") == "Hello, Lini from Dublin!"
+        assert greet_user("Maria", "Galway") == "Hello, Maria from Galway!"
 
     def test_different_name_and_city(self):
         assert greet_user("Alice", "Dublin") == "Hello, Alice from Dublin!"

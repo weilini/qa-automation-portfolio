@@ -13,11 +13,11 @@ import pytest
 @pytest.fixture
 def sample_user():
     """Provide a sample user dict for tests."""
-    return {"name": "Lini", "age": 30, "city": "Dublin"}
+    return {"name": "Alice", "age": 30, "city": "Dublin"}
 
 
 def test_user_has_name(sample_user):
-    assert sample_user["name"] == "Lini"
+    assert sample_user["name"] == "Alice"
 
 
 def test_user_has_age(sample_user):
@@ -66,7 +66,7 @@ def user_with_greeting(sample_user):
 
 
 def test_greeting(user_with_greeting):
-    assert user_with_greeting["greeting"] == "Hello, Lini!"
+    assert user_with_greeting["greeting"] == "Hello, Alice!"
 
 
 # ============================================================

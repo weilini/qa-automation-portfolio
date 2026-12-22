@@ -38,7 +38,7 @@ class TestSaveAndLoadJson:
 
     def test_save_then_load(self, tmp_path):
         file = tmp_path / "user.json"
-        data = {"name": "Lini", "age": 30}
+        data = {"name": "Alice", "age": 30}
         save_json(str(file), data)
         assert load_json(str(file)) == data
 

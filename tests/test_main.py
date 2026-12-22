@@ -7,7 +7,7 @@ from src.main import greet
 
 def test_greet_returns_expected_message():
     """greet() returns the expected message for a normal name."""
-    assert greet("Lini") == "Hello, Lini! Welcome to your Python journey."
+    assert greet("Alice") == "Hello, Alice! Welcome to your Python journey."
 
 
 def test_greet_raises_on_empty_name():

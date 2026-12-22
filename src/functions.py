@@ -23,8 +23,8 @@ def format_name(first: str, last: str, middle: str = "") -> str:
         A formatted full name.
 
     Examples:
-        format_name("Lini", "Wei") -> "Lini Wei"
-        format_name("Lini", "Wei", "Mary") -> "Lini Mary Wei"
+        format_name("Alice", "Smith") -> "Alice Smith"
+        format_name("Alice", "Smith", "Mary") -> "Alice Mary Smith"
     """
     if middle:
         return f"{first} {middle} {last}"
@@ -57,8 +57,8 @@ def build_profile(**info) -> dict:
         The same dictionary, unchanged.
 
     Examples:
-        build_profile(name="Lini", city="Dublin")
-        -> {"name": "Lini", "city": "Dublin"}
+        build_profile(name="Alice", city="Dublin")
+        -> {"name": "Alice", "city": "Dublin"}
     """
     return info
 
@@ -97,11 +97,13 @@ def convert_to_celsius(fahrenheit: float) -> float:
 
 
 if __name__ == "__main__":
-    print(format_name("Lini", "Wei"))  # Lini Wei
-    print(format_name("Lini", "Wei", "Mary"))  # Lini Mary Wei
+    print(format_name("Alice", "Smith"))  # Alice Smith
+    print(format_name("Alice", "Smith", "Mary"))  # Alice Mary Smith
     print(sum_all(1, 2, 3, 4, 5))  # 15
     print(sum_all())  # 0
-    print(build_profile(name="Lini", city="Dublin"))  # {'name': 'Lini', 'city': 'Dublin'}
+    print(
+        build_profile(name="Alice", city="Dublin")
+    )  # {'name': 'Alice', 'city': 'Dublin'}
     print(apply_twice(lambda x: x * 2, 3))  # 12
     print(convert_to_celsius(32))  # 0.0
     print(convert_to_celsius(212))  # 100.0

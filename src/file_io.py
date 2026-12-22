@@ -89,7 +89,7 @@ if __name__ == "__main__":
     write_text("/tmp/test_notes.txt", "Hello, world!")
     print(read_text("/tmp/test_notes.txt"))
 
-    save_json("/tmp/test_user.json", {"name": "Lini", "city": "Dublin"})
+    save_json("/tmp/test_user.json", {"name": "Alice", "city": "Dublin"})
     print(load_json("/tmp/test_user.json"))
 
     print(safe_divide(10, 2))

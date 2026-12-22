@@ -62,4 +62,4 @@ if __name__ == "__main__":
     print(celsius_to_fahrenheit(0))  # 32.0
     print(celsius_to_fahrenheit(100))  # 212.0
     print(calculate_age(2000, 2026))  # 26
-    print(greet_user("Lini", "Dublin"))  # Hello, Lini from Dublin!
+    print(greet_user("Alice", "Dublin"))  # Hello, Alice from Dublin!
