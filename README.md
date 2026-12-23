@@ -27,15 +27,14 @@ The codebase is organized by purpose to separate application logic, UI testing, 
 - **`src/`** — Core application and utility modules.
   - Includes Python fundamentals (`basics.py`, `data_structures.py`), advanced concepts (`oop_advanced.py`, `decorators.py`), a REST API client (`api_client.py`), and a CLI To-Do app (`todo/`).
 - **`pages/`** — Page Object Model (POM) implementations for UI tests (Login, Checkboxes, Dropdown).
-- **`tests/`** — 295 automated tests across three layers, plus 10 for the practice problems in `dsa_practice/`.
+- **`tests/`** — 295 automated tests across three layers.
   - **Unit tests:** 171 tests. Coverage is measured in CI and shown in the badge above.
   - **API tests:** 67 tests, of which 57 run without network access and 10 call a live public API.
   - **E2E tests:** 57 browser tests, 52 with Playwright and 5 with Selenium.
   - Uses `pytest` with fixtures, parametrization, and mocking.
-- **`docs/`** — Engineering and QA documentation.
-  - Includes Playwright POM patterns, API testing guides, and ISTQB CTFL study notes.
+- **`docs/`** — Short notes on the browser tests.
+  - Covers Playwright assertions, fixtures and the Page Object Model.
 - **`qa/`** — QA artifacts, including a Postman collection with 19 assertions for API validation.
-- **`dsa_practice/`** — Ongoing Data Structures & Algorithms practice (LeetCode).
 
 ---
 

@@ -68,6 +68,6 @@ indent-style = "space"
 
 
 [tool.pytest.ini_options]
-testpaths = ["tests", "dsa_practice"]
+testpaths = ["tests"]
 python_files = ["test_*.py", "*_test.py", "*.py"]
 addopts = "-v --cov=src --cov-report=term-missing"
