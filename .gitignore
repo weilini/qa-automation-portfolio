@@ -39,3 +39,4 @@ Thumbs.db
 allure-results/
 allure-report/
 PROGRESS.md
+coverage.xml

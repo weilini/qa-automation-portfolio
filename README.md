@@ -3,7 +3,7 @@
 ### 🌐 [Click here to view the Live Allure Test Report](https://weilini.github.io/qa-automation-portfolio/)
 
 ![Tests](https://github.com/weilini/qa-automation-portfolio/actions/workflows/tests.yml/badge.svg)
-![Coverage](https://img.shields.io/badge/coverage-63%25-green)
+[![Coverage](https://codecov.io/gh/weilini/qa-automation-portfolio/branch/main/graph/badge.svg)](https://codecov.io/gh/weilini/qa-automation-portfolio)
 
 A hands-on software engineering portfolio project demonstrating production-ready QA and backend development practices.
 
@@ -28,7 +28,7 @@ The codebase is organized by purpose to separate application logic, UI testing, 
 - **`tests/`** — 296 automated tests across three layers.
   - **API Tests:** 55 tests using `responses` for mocking.
   - **E2E Tests:** 52 Playwright UI tests.
-  - **Unit Tests:** 63% code coverage.
+  - **Unit Tests:** coverage is measured in CI and shown in the badge above.
   - Uses `pytest` with fixtures, parametrization, and mocking.
 - **`docs/`** — Engineering and QA documentation.
   - Includes Playwright POM patterns, API testing guides, and ISTQB CTFL study notes.
