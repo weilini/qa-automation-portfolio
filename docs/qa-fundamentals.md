@@ -84,7 +84,7 @@ New → Assigned → In Progress → Fixed → Ready for Retest → Closed
 | System | Whole system | Entire app |
 | Acceptance | User requirements | Client confirms |
 
-**I've done:** Unit testing (pytest tests in Python Playground)
+**I've done:** Unit testing (pytest tests in this repository)
 
 ---
 

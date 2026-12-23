@@ -20,7 +20,7 @@ jobs:
         python -m pip install --upgrade pip
         pip install -e ".[dev]"
         playwright install --with-deps chromium
-    - name: Run E2E tests
+    - name: Run E2E and live API tests
       env:
         RUN_E2E: "1"
-      run: pytest tests/e2e --no-cov
+      run: pytest tests/e2e tests/test_api.py --no-cov
